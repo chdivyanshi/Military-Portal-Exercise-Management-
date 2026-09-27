@@ -1,0 +1,8 @@
+.idea/
+*.iml
+target/
+.DS_Store
+__MACOSX/
+._*
+military-portal/
+src/main/resources/application.properties
